@@ -1,0 +1,153 @@
+.aboutContainer {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  flex-wrap: wrap; /* Allows wrapping on small screens */
+}
+
+.aboutContent {
+  max-width: 650px;
+  flex: 1 1 100%; /* Grow/shrink on smaller screens */
+  z-index: 1; /* Ensure it stays above abstract graphic */
+}
+
+/* Headings and Subheadings */
+.subHeading {
+  font-size: 18px;
+  color: #ff8c00;
+  font-weight: 500;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.mainHeading {
+  font-size: 44px;
+  font-weight: 700;
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+.paragraph {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* "HOW IT WORKS" Button Styling */
+.howItWorksButton {
+  display: inline-block;
+  background-color: #ff8c00;
+  color: white;
+  padding: 12px 30px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+  margin-top: 15px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.howItWorksButton:hover {
+  background-color: #e07b00;
+}
+
+/* Abstract Corner Graphic */
+.abstractGraphic {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 15vw;
+  height: 15vw;
+  max-width: 400px;
+  max-height: 400px;
+  min-width: 150px;
+  min-height: 150px;
+  background-color: #ffcccc;
+  border-top-left-radius: 100%;
+  clip-path: polygon(0% 100%, 100% 100%, 100% 0%);
+  opacity: 0.8;
+  z-index: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .mainHeading {
+    font-size: 38px;
+  }
+  .paragraph {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 768px) {
+  .aboutContainer {
+    flex-direction: column; /* Stack content vertically */
+    align-items: center;
+    padding: 0;
+  }
+
+  .aboutContent {
+    max-width: 100%;
+    text-align: center;
+    padding-bottom: 330px;
+  }
+
+  .mainHeading {
+    font-size: 32px;
+  }
+
+  .paragraph {
+    font-size: 16px;
+  }
+
+  .howItWorksButton {
+    padding: 10px 25px;
+    font-size: 13px;
+  }
+
+  .abstractGraphic {
+    width: 30vw;
+    height: 30vw;
+    max-width: 250px;
+    max-height: 250px;
+    min-width: 100px;
+    min-height: 100px;
+    bottom: 10px;
+    right: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mainHeading {
+    font-size: 18px;
+    margin-bottom: 0;
+  }
+
+  .paragraph {
+    font-size: 12px;
+    margin-bottom: 0;
+  }
+
+  .howItWorksButton {
+    padding: 8px 20px;
+    font-size: 12px;
+  }
+
+  .abstractGraphic {
+    display: none; /* Hide graphic on very small screens */
+  }
+  .aboutContainer{
+    padding: 0;
+  }
+  
+  .aboutContent {
+    padding-bottom: 400px;
+  }
+}
